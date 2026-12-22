@@ -1,0 +1,16 @@
+{
+  "name": "大耳狗的雲朵記帳本",
+  "short_name": "大耳狗記帳",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eff9ff",
+  "theme_color": "#bfe8ff",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
